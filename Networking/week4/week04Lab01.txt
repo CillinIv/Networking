@@ -1,0 +1,3 @@
+A perscription can only be written by a doctor if it's to be given to a patient
+
+A perscription can only be given to a patient by a speific physician
